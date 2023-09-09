@@ -4,6 +4,7 @@ This project is mainly designed for automatic subtitle generator.
 - Open AI Whisepr Model
 
 ### Subtitle Translation 
-- NLLB 
+- Facebook NLLB Model 
 
-### Command line Arguments
+### Guide
+- [Command line Arguments](https://github.com/jhj0517/Whisper-WebUI/wiki/Command-Line-Arguments)

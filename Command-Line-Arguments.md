@@ -1,7 +1,11 @@
-## batch file
+## How to use
 You can run project with some command line arguments by running [`user-start-webui.bat`](https://github.com/jhj0517/Whisper-WebUI/blob/master/user-start-webui.bat) file.
 
 You can set the values in there and run it. 
+
+Or you can just run the project directly on command line with lower case arguments, for example:
+
+`python app.py --share --server_name 0.0.0.0 --theme author/example_theme` 
 
 ## Arguments 
 | Variable     | Description                                                                                                                           | Example Value           |

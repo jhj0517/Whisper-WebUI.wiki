@@ -1,0 +1,1 @@
+This project is mainly designed for automatic subtitle generator.

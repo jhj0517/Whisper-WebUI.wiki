@@ -1,4 +1,6 @@
-| Parameters            | Description                                                                                                                                                                                                                        |
+## Advanced Parameters
+
+| Parameter             | Description                                                                                                                                                                                                                        |
 |-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `beam_size`           | Parameter used in the beam search algorithm.  <br/> TLDR; **Higher beam size, higher quality but slower transcription. Smaller beam size, lower quality but faster transcription.**                                                   |
 | `log_prob_threshold`  | Parameter related to how whisper handles the "silent" part of the audio.  If the average log probability over sampled tokens is below this value, treat as failed. <br/> TLDR; **Lower this value if you want Whisper to be more "sensitive" to small sounds. Adjust together with `no_speech_threshold` and see what happens.** |

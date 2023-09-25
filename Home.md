@@ -7,5 +7,6 @@ This project is mainly designed for automatic subtitle generator.
 ### Subtitle Translation 
 - Facebook NLLB Model 
 
-### Command line arguments
+### Guides
 - [Command line Arguments](https://github.com/jhj0517/Whisper-WebUI/wiki/Command-Line-Arguments)
+- [Whisper Advanced Parameters](https://github.com/jhj0517/Whisper-WebUI/wiki/Whisper-Advanced-Parameters)

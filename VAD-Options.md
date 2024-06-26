@@ -1,6 +1,6 @@
 Currently Silero VAD is only implemented with faster-whisper. So Silero VAD is only usable when you use faster-whisper.
 
-## Silero VAD Parameters
+## VAD Parameters
 
 | Parameter             | Description                                                                                                                                                                                                                        |
 |-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

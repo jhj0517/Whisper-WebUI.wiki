@@ -9,5 +9,5 @@ This project is mainly designed for automatic subtitle generator.
 
 ### Guides
 - [Command line Arguments](https://github.com/jhj0517/Whisper-WebUI/wiki/Command-Line-Arguments)
-- [Silero VAD Options](https://github.com/jhj0517/Whisper-WebUI/wiki/Silero-VAD-Options)
+- [VAD Parameters](https://github.com/jhj0517/Whisper-WebUI/wiki/Silero-VAD-Options)
 - [Whisper Advanced Parameters](https://github.com/jhj0517/Whisper-WebUI/wiki/Whisper-Advanced-Parameters)

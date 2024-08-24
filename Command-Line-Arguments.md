@@ -5,7 +5,7 @@ You can set the values in there and run it.
 
 Or you can just run the project directly on command line with lower case arguments, for example:
 
-`python app.py --share --server_name 0.0.0.0 --theme author/example_theme` 
+`python app.py --whisper_type insanely_fast_whisper --share --server_name 0.0.0.0 --theme author/example_theme` 
 
 ## Arguments 
 Most arguments are related to Gradio's `launch` options. See the [Gradio documentation](https://www.gradio.app/docs/interface#interface-launch) for a detailed explanation.
